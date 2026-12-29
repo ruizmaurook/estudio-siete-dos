@@ -285,7 +285,7 @@
     modal.hidden = false;
   }
 
-  // Proyecto destacado (Chatbot for SUNO prompts)
+  // Proyecto destacado (Suno Prompt Generator v4.0)
   function renderSpotlight() {
     const f = data.featuredProject;
     if (!f) return;
@@ -300,32 +300,32 @@
           ${f.requirements.map((r) => `<span class="pill">${esc(r)}</span>`).join("")}
         </div>
         <div class="spotlight-actions">
-          <button type="button" class="btn btn-coral" id="spotlightGithubBtn">${esc(f.primaryLabel)}</button>
-          <a href="${esc(f.secondaryLink)}" target="_blank" rel="noopener" class="btn btn-ghost">
+          <button type="button" class="btn btn-coral" id="spotlightPrimaryBtn">${esc(f.primaryLabel)}</button>
+          <a href="${esc(f.secondaryLink)}" class="btn btn-ghost"${f.secondaryLink.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>
             ${esc(f.secondaryLabel)}
           </a>
         </div>
       </div>
-      <div class="terminal-box" aria-label="Ejemplo de flujo en Python">
+      <div class="terminal-box" aria-label="Vista previa de Suno Prompt Generator v4.0">
         <div class="terminal-head">
           <span></span><span></span><span></span>
-          <em>suno_prompt_bot.py</em>
+          <em>suno-prompt-generator · v4.0</em>
         </div>
         <div class="terminal-body">
-          <div><span class="t-prompt">$</span> python suno_prompt_bot.py</div>
-          <div><span class="t-key">model:</span> <span class="t-val">gemini-2.5-pro</span></div>
-          <div><span class="t-key">idea:</span> "rock atmosférico nostálgico, guitarras con reverb larga"</div>
-          <div style="margin-top:0.65rem;color:#94a3b8"># Output optimizado para Suno:</div>
-          <div style="color:#67e8f9">[Atmospheric Alt-Rock, 92 BPM, Minor Key, Shimmering Reverb Guitars, Warm Analog Bass, Dynamic Live Drums, Melancholic Ethereal Vocals...]</div>
+          <div><span class="t-prompt">$</span> ./scripts/start.sh</div>
+          <div><span class="t-key">providers:</span> <span class="t-val">Claude &amp; Gemini</span></div>
+          <div><span class="t-key">kb:</span> suno_knowledge.json (v3.0 · v4–v5.5)</div>
+          <div><span class="t-key">modes:</span> Vocal · Instrumental · Cover · Extend · Remaster</div>
+          <div style="margin-top:0.65rem;color:#67e8f9">→ http://127.0.0.1:8000 (lista)</div>
         </div>
       </div>
     `;
 
-    document.getElementById("spotlightGithubBtn").addEventListener("click", () => {
+    document.getElementById("spotlightPrimaryBtn").addEventListener("click", () => {
       if (f.primaryLink) {
         window.open(f.primaryLink, "_blank", "noopener");
       } else {
-        showToast("Agregá el link de tu repositorio en featuredProject.primaryLink (data/content.js).");
+        showToast("Suno Prompt Generator v4.0: descarga directa próximamente.");
       }
     });
   }

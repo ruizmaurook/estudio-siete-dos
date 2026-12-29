@@ -120,19 +120,19 @@ window.STUDIO_DATA = {
   ],
 
   /**
-   * PROYECTO DESTACADO (traído de tu Google Sites actual)
+   * PROYECTO DESTACADO (actualizado a v4.0 sin exponer el repo privado)
    */
   featuredProject: {
-    badge: "Herramienta IA & Música",
-    title: "Chatbot for SUNO prompts",
-    subtitle: "Generador avanzado de prompts para Suno usando Gemini 2.5-Pro",
+    badge: "Herramienta IA & Música · v4.0",
+    title: "Suno Prompt Generator",
+    subtitle: "App standalone para Linux con Claude y Gemini (Suno v4 a v5.5 · KB v3.0)",
     description:
-      "Un chatbot en Python pre-entrenado que toma tu descripción en lenguaje natural y la convierte en un prompt avanzado y estructurado para obtener mejores resultados en Suno. Requiere conocimientos básicos de Python, instalar las librerías y usar tu propia API Key de Gemini.",
-    requirements: ["Python 3", "Gemini API Key", "Modelo Gemini 2.5-Pro"],
-    primaryLink: "", // Pegar link de tu repositorio de GitHub
-    primaryLabel: "Ver en GitHub",
-    secondaryLink: "https://aistudio.google.com/prompts/new_chat",
-    secondaryLabel: "Obtener API Key en AI Studio"
+      "Aplicación local con interfaz web oscura y servidor FastAPI pensada para generar, estructurar y refinar prompts profesionales para Suno AI. Incluye modos Vocal, Instrumental, Cover, Extend y Remaster, límites reales por modelo, catálogo interactivo de metatags y control de sliders (Weirdness, Style/Audio Influence, Vocal Gender).",
+    requirements: ["Linux Standalone", "Claude & Gemini", "KB Suno v3.0", "FastAPI"],
+    primaryLink: "", // Pegar link de descarga directa cuando publiques el release
+    primaryLabel: "Próximamente",
+    secondaryLink: "#novedades",
+    secondaryLabel: "Ver detalles"
   },
 
   /**
@@ -143,18 +143,18 @@ window.STUDIO_DATA = {
     {
       id: "chatbot-suno-guia",
       category: "IA & Música",
-      date: "Destacado",
+      date: "Actualizado · v4.0",
       readTime: "4 min",
-      title: "Chatbot for SUNO prompts: cómo sacarle el jugo a tus ideas musicales",
+      title: "Suno Prompt Generator v4.0: nueva etapa con Claude, Gemini y KB v3.0",
       excerpt:
-        "Te cuento cómo funciona el asistente en Python con Gemini 2.5-Pro para transformar una idea simple en un prompt detallado de género, instrumentación y estructura.",
+        "La versión anterior (el chatbot básico con Gemini 2.5-Pro) quedó reemplazada por una app standalone completa para Linux con soporte para Suno v4–v5.5.",
       body: [
-        "Uno de los puntos más difíciles al experimentar con herramientas como Suno es traducir una idea musical que tenés en la cabeza en un prompt claro y efectivo.",
-        "Para resolverlo armé este chatbot en Python apoyado en Gemini 2.5-Pro: le escribís una descripción libre (por ejemplo, el clima, el estilo o la instrumentación que buscás) y te devuelve un prompt estructurado listo para usar.",
-        "¿Qué necesitás para correrlo? Conocimientos básicos de Python, instalar las dependencias del repositorio y generar una API Key gratuita o propia en Google AI Studio (aistudio.google.com/prompts/new_chat).",
-        "Próximamente voy a ir subiendo el enlace directo al repositorio de GitHub y ejemplos reales de prompts generados."
+        "El viejo chatbot en Python con Gemini 2.5-Pro quedó discontinuado y fue reemplazado por Suno Prompt Generator v4.0.",
+        "Ahora funciona como una aplicación standalone en Linux (FastAPI + interfaz web oscura en localhost) que soporta tanto Anthropic Claude como Google Gemini, sin necesidad de Ollama ni una segunda PC.",
+        "Integra la base de conocimiento Suno AI v3.0 con los límites reales de cada modelo (1000 caracteres en Style y 5000 en Lyrics para v4.5–v5.5), modos Vocal, Instrumental, Cover, Extend y Remaster, además de un catálogo interactivo de metatags y gestión segura de API Keys.",
+        "Cuando esté lista la versión empaquetada para distribuir, vas a encontrar el enlace de descarga directa acá en la web."
       ],
-      tags: ["Suno", "Python", "Gemini", "IA"]
+      tags: ["Suno", "Claude", "Gemini", "Linux", "IA"]
     },
     {
       id: "tip-gain-staging",
