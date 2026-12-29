@@ -37,6 +37,7 @@
         <a href="#plugins">Plugins</a>
         <a href="#herramienta-ia">IA &amp; Suno</a>
         <a href="#novedades">Novedades &amp; Tips</a>
+        <a href="#videos">Videos</a>
         <a href="#patreon">Patreon</a>
         <a href="#contacto">Contacto</a>
       </nav>
@@ -62,6 +63,7 @@
       <a href="#plugins">Plugins</a>
       <a href="#herramienta-ia">IA &amp; Suno</a>
       <a href="#novedades">Novedades &amp; Tips</a>
+      <a href="#videos">Videos</a>
       <a href="#patreon">Patreon</a>
       <a href="#contacto">Contacto</a>
       <a href="#patreon" class="btn btn-coral" data-patreon-link>Apoyar en Patreon</a>
@@ -200,6 +202,26 @@
       </div>
     </section>
 
+    <!-- Videos recomendados -->
+    <section class="section section-videos" id="videos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Selección curada</span>
+            <h2>Videos Recomendados</h2>
+          </div>
+          <p class="section-desc">
+            Reseñas, comparativas y pruebas reales de plugins con IA y herramientas de producción
+            musical.
+          </p>
+        </div>
+
+        <div class="videos-grid" id="videosGrid">
+          <!-- Generado por JS desde videos -->
+        </div>
+      </div>
+    </section>
+
     <!-- Patreon / Apoyo -->
     <section class="section section-patreon" id="patreon">
       <div class="container">
@@ -271,6 +293,14 @@
     <div class="modal-panel modal-panel--article">
       <button class="modal-close" type="button" data-close-modal aria-label="Cerrar artículo">&times;</button>
       <div id="articleModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Modal de video de YouTube -->
+  <div class="modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+    <div class="modal-panel modal-panel--video">
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar video">&times;</button>
+      <div id="videoModalBody"></div>
     </div>
   </div>
 

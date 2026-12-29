@@ -423,6 +423,69 @@
     modal.hidden = false;
   }
 
+  // Videos recomendados
+  function renderVideos() {
+    const grid = document.getElementById("videosGrid");
+    if (!grid || !Array.isArray(data.videos)) return;
+
+    grid.innerHTML = data.videos
+      .map(
+        (v) => `
+      <article class="video-card">
+        <button type="button" class="video-thumb" data-open-video="${esc(v.id)}" aria-label="Reproducir ${esc(v.title)}">
+          <img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="${esc(v.title)}" loading="lazy" />
+          <span class="video-play" aria-hidden="true"></span>
+        </button>
+        <div class="video-body">
+          <div class="video-meta">
+            <span class="video-tag">${esc(v.tag)}</span>
+            <span>${esc(v.channel)}</span>
+          </div>
+          <h3>${esc(v.title)}</h3>
+          <p>${esc(v.summary)}</p>
+          <div class="video-actions">
+            <button type="button" class="btn btn-coral btn-sm" data-open-video="${esc(v.id)}">
+              Ver acá
+            </button>
+            <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
+              Abrir en YouTube ↗
+            </a>
+          </div>
+        </div>
+      </article>`
+      )
+      .join("");
+
+    grid.querySelectorAll("[data-open-video]").forEach((btn) => {
+      btn.addEventListener("click", () => openVideoModal(btn.dataset.openVideo));
+    });
+  }
+
+  function openVideoModal(id) {
+    const v = (data.videos || []).find((item) => item.id === id);
+    if (!v) return;
+    const modal = document.getElementById("videoModal");
+    const body = document.getElementById("videoModalBody");
+    body.innerHTML = `
+      <span class="eyebrow">${esc(v.tag)} · ${esc(v.channel)}</span>
+      <h2 id="videoModalTitle" style="font-size:clamp(1.25rem,2.4vw,1.65rem);margin-bottom:0.4rem">${esc(v.title)}</h2>
+      <div class="video-embed">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/${esc(v.id)}?autoplay=1&rel=0"
+          title="${esc(v.title)}"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div style="margin-top:0.9rem;display:flex;justify-content:flex-end">
+        <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
+          Ver en YouTube ↗
+        </a>
+      </div>
+    `;
+    modal.hidden = false;
+  }
+
   // Patreon
   function renderPatreon() {
     document.getElementById("patreonHeading").textContent = data.patreon.heading;
@@ -477,17 +540,23 @@
       });
     });
 
+    function closeAllModals() {
+      document.querySelectorAll(".modal-backdrop").forEach((m) => (m.hidden = true));
+      const vBody = document.getElementById("videoModalBody");
+      if (vBody) vBody.innerHTML = "";
+    }
+
     document.querySelectorAll(".modal-backdrop").forEach((modal) => {
       modal.addEventListener("click", (e) => {
         if (e.target === modal || e.target.matches("[data-close-modal]")) {
-          modal.hidden = true;
+          closeAllModals();
         }
       });
     });
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
-        document.querySelectorAll(".modal-backdrop").forEach((m) => (m.hidden = true));
+        closeAllModals();
       }
     });
   }
@@ -613,6 +682,7 @@
   renderRadarStats();
   renderArticleCategories();
   renderArticles();
+  renderVideos();
   renderPatreon();
   bindEvents();
 })();

@@ -268,6 +268,45 @@ window.STUDIO_DATA = {
   ],
 
   /**
+   * VIDEOS RECOMENDADOS (YouTube)
+   * Para agregar un video nuevo solo pegá su id de YouTube (lo que va después de v=)
+   */
+  videos: [
+    {
+      id: "M-JMwIirzLk",
+      title: "Best AI Music Tools for Producers in 2026 (The Only Ones Worth Using)",
+      channel: "Low End Candy",
+      tag: "IA & Producción",
+      summary:
+        "Repaso directo por las herramientas de IA que realmente valen la pena para productores, separando lo útil del humo."
+    },
+    {
+      id: "XdDKpu_qj5o",
+      title: "The Best AI Plugins for Music Production (2026)",
+      channel: "Plugins Masters",
+      tag: "Plugins IA",
+      summary:
+        "Recorrido por los plugins con IA más destacados para mezcla, EQ inteligente, restauración vocal y composición."
+    },
+    {
+      id: "M0zWHTSJahw",
+      title: "Best & Ultimate Mixing Plugin In 2026? - Sonible Smart:chain",
+      channel: "Amner Hunter",
+      tag: "Mezcla & Review",
+      summary:
+        "Prueba práctica y comparativa de Sonible smart:chain frente a otras suites de mezcla inteligente como iZotope."
+    },
+    {
+      id: "N1w1aFBn0e0",
+      title: "MY TOP 10 PLUGINS OF 2026",
+      channel: "Studio Life",
+      tag: "Top Plugins",
+      summary:
+        "Selección de los 10 plugins favoritos del año para producción, mezcla y acabado en el DAW."
+    }
+  ],
+
+  /**
    * PATREON / APOYO
    */
   patreon: {
