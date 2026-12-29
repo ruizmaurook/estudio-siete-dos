@@ -12,7 +12,7 @@ window.STUDIO_DATA = {
     tagline:
       "Plugins de audio independientes, tips de mezcla y producción, novedades del sector y misceláneas entre música e inteligencia artificial.",
     email: "contacto@estudiosietedos.com", // Reemplazar con tu correo real
-    patreonUrl: "https://www.patreon.com/", // Reemplazar con tu página de Patreon
+    patreonUrl: "https://www.patreon.com/c/MauroRuiz",
     githubUrl: "https://github.com/", // Reemplazar con tu perfil o repo de GitHub
     youtubeUrl: "", // Opcional
     instagramUrl: "", // Opcional
