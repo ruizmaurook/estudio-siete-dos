@@ -127,8 +127,8 @@ window.STUDIO_DATA = {
     title: "Suno Prompt Generator",
     subtitle: "App standalone para Linux con Claude y Gemini (Suno v4 a v5.5 · KB v3.0)",
     description:
-      "Aplicación local con interfaz web oscura y servidor FastAPI pensada para generar, estructurar y refinar prompts profesionales para Suno AI. Incluye modos Vocal, Instrumental, Cover, Extend y Remaster, límites reales por modelo, catálogo interactivo de metatags y control de sliders (Weirdness, Style/Audio Influence, Vocal Gender).",
-    requirements: ["Linux Standalone", "Claude & Gemini", "KB Suno v3.0", "FastAPI"],
+      "Aplicación local con interfaz web oscura y servidor FastAPI pensada para generar, estructurar y refinar prompts profesionales para Suno AI. Funciona directamente por CLI con Claude y Gemini (sin depender de API keys), e incluye modos Vocal, Instrumental, Cover, Extend y Remaster, límites reales por modelo, catálogo interactivo de metatags y control de sliders (Weirdness, Style/Audio Influence, Vocal Gender).",
+    requirements: ["Linux Standalone", "CLI (sin API Key)", "Claude & Gemini", "KB Suno v3.0"],
     primaryLink: "", // Pegar link de descarga directa cuando publiques el release
     primaryLabel: "Próximamente",
     secondaryLink: "#novedades",
@@ -149,9 +149,9 @@ window.STUDIO_DATA = {
       excerpt:
         "La versión anterior (el chatbot básico con Gemini 2.5-Pro) quedó reemplazada por una app standalone completa para Linux con soporte para Suno v4–v5.5.",
       body: [
-        "El viejo chatbot en Python con Gemini 2.5-Pro quedó discontinuado y fue reemplazado por Suno Prompt Generator v4.0.",
-        "Ahora funciona como una aplicación standalone en Linux (FastAPI + interfaz web oscura en localhost) que soporta tanto Anthropic Claude como Google Gemini, sin necesidad de Ollama ni una segunda PC.",
-        "Integra la base de conocimiento Suno AI v3.0 con los límites reales de cada modelo (1000 caracteres en Style y 5000 en Lyrics para v4.5–v5.5), modos Vocal, Instrumental, Cover, Extend y Remaster, además de un catálogo interactivo de metatags y gestión segura de API Keys.",
+        "El viejo chatbot en Python que dependía de una API Key de Gemini 2.5-Pro quedó discontinuado y fue reemplazado por Suno Prompt Generator v4.0.",
+        "Ahora funciona como una aplicación standalone en Linux (FastAPI + interfaz web oscura en localhost) que trabaja por CLI con Claude y Gemini, sin depender de API Keys, Ollama ni una segunda PC.",
+        "Integra la base de conocimiento Suno AI v3.0 con los límites reales de cada modelo (1000 caracteres en Style y 5000 en Lyrics para v4.5–v5.5), modos Vocal, Instrumental, Cover, Extend y Remaster, además de un catálogo interactivo de metatags.",
         "Cuando esté lista la versión empaquetada para distribuir, vas a encontrar el enlace de descarga directa acá en la web."
       ],
       tags: ["Suno", "Claude", "Gemini", "Linux", "IA"]

@@ -313,7 +313,7 @@
         </div>
         <div class="terminal-body">
           <div><span class="t-prompt">$</span> ./scripts/start.sh</div>
-          <div><span class="t-key">providers:</span> <span class="t-val">Claude &amp; Gemini</span></div>
+          <div><span class="t-key">providers:</span> <span class="t-val">Claude &amp; Gemini (CLI · sin API)</span></div>
           <div><span class="t-key">kb:</span> suno_knowledge.json (v3.0 · v4–v5.5)</div>
           <div><span class="t-key">modes:</span> Vocal · Instrumental · Cover · Extend · Remaster</div>
           <div style="margin-top:0.65rem;color:#67e8f9">→ http://127.0.0.1:8000 (lista)</div>
