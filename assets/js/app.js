@@ -6,7 +6,8 @@
     pluginCategory: "Todos",
     pluginFormat: "Todos",
     pluginQuery: "",
-    articleCategory: "Todos"
+    articleCategory: "Todos",
+    videoLang: "Todos"
   };
 
   // Helper de seguridad para HTML
@@ -424,11 +425,41 @@
   }
 
   // Videos recomendados
+  function renderVideoFilters() {
+    const container = document.getElementById("videoLangFilters");
+    if (!container) return;
+    const options = [
+      { key: "Todos", label: "Todos" },
+      { key: "ES", label: "Español" },
+      { key: "EN", label: "Inglés" }
+    ];
+    container.innerHTML = options
+      .map(
+        (opt) => `
+      <button type="button" class="chip ${opt.key === state.videoLang ? "active" : ""}" data-vlang="${esc(opt.key)}">
+        ${esc(opt.label)}
+      </button>`
+      )
+      .join("");
+
+    container.querySelectorAll("[data-vlang]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.videoLang = btn.dataset.vlang;
+        renderVideoFilters();
+        renderVideos();
+      });
+    });
+  }
+
   function renderVideos() {
     const grid = document.getElementById("videosGrid");
     if (!grid || !Array.isArray(data.videos)) return;
 
-    grid.innerHTML = data.videos
+    const list = data.videos.filter(
+      (v) => state.videoLang === "Todos" || (v.lang || "EN") === state.videoLang
+    );
+
+    grid.innerHTML = list
       .map(
         (v) => `
       <article class="video-card">
@@ -438,7 +469,7 @@
         </button>
         <div class="video-body">
           <div class="video-meta">
-            <span class="video-tag">${esc(v.tag)}</span>
+            <span class="video-tag">${esc(v.tag)} · ${esc(v.lang || "EN")}</span>
             <span>${esc(v.channel)}</span>
           </div>
           <h3>${esc(v.title)}</h3>
@@ -682,6 +713,7 @@
   renderRadarStats();
   renderArticleCategories();
   renderArticles();
+  renderVideoFilters();
   renderVideos();
   renderPatreon();
   bindEvents();

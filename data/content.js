@@ -270,10 +270,84 @@ window.STUDIO_DATA = {
   /**
    * VIDEOS RECOMENDADOS (YouTube)
    * Para agregar un video nuevo solo pegá su id de YouTube (lo que va después de v=)
+   * lang: "ES" | "EN"
    */
   videos: [
     {
+      id: "1eLD7nQSQo4",
+      lang: "ES",
+      title: "El MEJOR plugin de MEZCLA con IA que he PROBADO | Curso 1hs+",
+      channel: "Para Artistas Club",
+      tag: "Mezcla & IA",
+      summary:
+        "Clase práctica extensa probando a fondo plugins de mezcla asistida por inteligencia artificial."
+    },
+    {
+      id: "CZtClKIgeuE",
+      lang: "ES",
+      title: "MASTERIZANDO CON INTELIGENCIA ARTIFICIAL ¿MEJOR QUE UN HUMANO?",
+      channel: "REAL HITS MUSIC",
+      tag: "Mastering IA",
+      summary:
+        "Comparativa directa entre un mastering hecho por un ingeniero y uno asistido por IA."
+    },
+    {
+      id: "82u_itdyPo8",
+      lang: "ES",
+      title: "MASTERING CON INTELIGENCIA ARTIFICIAL",
+      channel: "Gabriel Ranalletta",
+      tag: "Mastering IA",
+      summary:
+        "Análisis en español de cómo rinden las herramientas actuales de masterización con IA en proyectos reales."
+    },
+    {
+      id: "zOnk8uGaWAM",
+      lang: "ES",
+      title: "Cómo MASTERIZAR sin saber MASTERIZAR (usando IA)",
+      channel: "Franco Cesti",
+      tag: "Tips & Mastering",
+      summary:
+        "Flujo de trabajo simple para llegar a un máster competitivo apoyándose en asistentes inteligentes."
+    },
+    {
+      id: "o2p1UWjDa1o",
+      lang: "ES",
+      title: "SUNO STUDIO: guía completa en español | Stems, instrumentos y edición",
+      channel: "MAGNUS IA",
+      tag: "Suno Studio",
+      summary:
+        "Recorrido paso a paso por Suno Studio: separación de stems, instrumentos y edición dentro de la plataforma."
+    },
+    {
+      id: "3mT0fmB9_Rg",
+      lang: "ES",
+      title: "MEJORA canciones generadas con SUNO como un PRO (Remaster externo)",
+      channel: "IA Sonora",
+      tag: "Suno & DAW",
+      summary:
+        "Proceso paso a paso para mejorar y remasterizar canciones creadas en Suno fuera de la plataforma."
+    },
+    {
+      id: "jVOUhoy78Us",
+      lang: "ES",
+      title: "3 plugins para tu DAW: afina, masteriza y pasa tus stems de Suno a MIDI",
+      channel: "AuraSound Studio",
+      tag: "Plugins & Suno",
+      summary:
+        "Herramientas prácticas para llevar tus stems de Suno al DAW, afinarlos, convertirlos a MIDI y masterizar."
+    },
+    {
+      id: "SM3TFHFF4E4",
+      lang: "ES",
+      title: "Suno AI V4 - Tutorial Español | Función Persona",
+      channel: "Rintastal GOLIART",
+      tag: "Suno AI",
+      summary:
+        "Cómo crear música con Suno AI v4 y aprovechar la función Persona para mantener consistencia sonora."
+    },
+    {
       id: "M-JMwIirzLk",
+      lang: "EN",
       title: "Best AI Music Tools for Producers in 2026 (The Only Ones Worth Using)",
       channel: "Low End Candy",
       tag: "IA & Producción",
@@ -282,6 +356,7 @@ window.STUDIO_DATA = {
     },
     {
       id: "XdDKpu_qj5o",
+      lang: "EN",
       title: "The Best AI Plugins for Music Production (2026)",
       channel: "Plugins Masters",
       tag: "Plugins IA",
@@ -290,6 +365,7 @@ window.STUDIO_DATA = {
     },
     {
       id: "M0zWHTSJahw",
+      lang: "EN",
       title: "Best & Ultimate Mixing Plugin In 2026? - Sonible Smart:chain",
       channel: "Amner Hunter",
       tag: "Mezcla & Review",
@@ -298,6 +374,7 @@ window.STUDIO_DATA = {
     },
     {
       id: "N1w1aFBn0e0",
+      lang: "EN",
       title: "MY TOP 10 PLUGINS OF 2026",
       channel: "Studio Life",
       tag: "Top Plugins",
