@@ -330,6 +330,23 @@
     });
   }
 
+  // Radar de datos IA & Audio
+  function renderRadarStats() {
+    const grid = document.getElementById("radarGrid");
+    if (!grid || !Array.isArray(data.radarStats) || !data.radarStats.length) return;
+    grid.innerHTML = data.radarStats
+      .map(
+        (s) => `
+      <div class="radar-card">
+        <span class="radar-value">${esc(s.value)}</span>
+        <span class="radar-label">${esc(s.label)}</span>
+        <span class="radar-detail">${esc(s.detail)}</span>
+        <span class="radar-source">${esc(s.source)}</span>
+      </div>`
+      )
+      .join("");
+  }
+
   // Artículos
   function renderArticleCategories() {
     const container = document.getElementById("articleCategories");
@@ -593,6 +610,7 @@
   renderPluginCategories();
   renderPlugins();
   renderSpotlight();
+  renderRadarStats();
   renderArticleCategories();
   renderArticles();
   renderPatreon();

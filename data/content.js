@@ -136,6 +136,36 @@ window.STUDIO_DATA = {
   },
 
   /**
+   * DATOS DE INTERÉS (Radar IA & Audio)
+   */
+  radarStats: [
+    {
+      value: "78–87%",
+      label: "Productores que usan IA",
+      detail: "En alguna etapa del flujo de trabajo diario.",
+      source: "LANDR / Water & Music"
+    },
+    {
+      value: "~71%",
+      label: "Separación de stems",
+      detail: "Es la herramienta IA más adoptada en estudio.",
+      source: "Encuestas de producción"
+    },
+    {
+      value: "97%",
+      label: "No la distingue a ciegas",
+      detail: "Oyentes que no diferencian con certeza audio 100% IA.",
+      source: "Deezer / Ipsos"
+    },
+    {
+      value: "0.5–3%",
+      label: "Escuchas en streaming",
+      detail: "Pese a ser 18%–40%+ de las subidas diarias.",
+      source: "Reportes de DSPs"
+    }
+  ],
+
+  /**
    * ARTÍCULOS: NOVEDADES, TIPS Y MISCELÁNEAS
    * Categorías: "Novedades" | "Tips de Audio" | "IA & Música" | "Misceláneas"
    */
@@ -157,49 +187,83 @@ window.STUDIO_DATA = {
       tags: ["Suno", "Claude", "Gemini", "Linux", "IA"]
     },
     {
-      id: "tip-gain-staging",
-      category: "Tips de Audio",
-      date: "Ejemplo · Dic 2026",
-      readTime: "3 min",
-      title: "Gain staging simple antes de abrir tu primer compresor",
-      excerpt:
-        "Una rutina rápida de 2 minutos para que tus plugins de color y dinámica respondan de forma predecible en toda la mezcla.",
-      body: [
-        "Antes de empezar a ecualizar o comprimir, tomarse dos minutos para equilibrar los niveles de entrada cambia por completo cómo responde cada plugin.",
-        "Si trabajás con emulaciones analógicas o saturadores, entrar demasiado fuerte empuja la etapa de saturación antes de tiempo. Apuntar a niveles promedio cercanos a -18 dBFS RMS (con picos cómodos por debajo de -6 dBFS) te da margen de sobra.",
-        "Además, te permite comparar un plugin encendido y apagado sin que el aumento de volumen engañe al oído."
-      ],
-      tags: ["Mezcla", "Flujo de trabajo", "Niveles"]
-    },
-    {
-      id: "novedad-formato-clap",
+      id: "ia-flujo-trabajo-estudio",
       category: "Novedades",
-      date: "Ejemplo · Dic 2026",
+      date: "Dic 2026",
       readTime: "4 min",
-      title: "Por qué todos mis próximos plugins también salen en formato CLAP",
+      title: "La IA en el estudio hoy: por qué el valor real está en el flujo de trabajo",
       excerpt:
-        "Ventajas reales de CLAP frente a otros formatos: modulación por nota, mejor rendimiento en CPUs modernas y estándar abierto.",
+        "Lejos de la promesa de hacer un hit con un clic, los ingenieros eligen asistentes técnicos que ahorran tiempo sin quitar control creativo.",
       body: [
-        "CLAP (Clever Audio Plug-in API) es un estándar abierto diseñado para ser liviano, rápido de implementar y amigable tanto con desarrolladores independientes como con usuarios de Linux, Windows y macOS.",
-        "Entre sus ventajas más interesantes están la automatización y modulación no destructiva, mejor aprovechamiento de hilos de CPU y compatibilidad creciente en DAWs como REAPER, Bitwig Studio y otros.",
-        "Por eso en Estudio Siete Dos vamos a priorizar builds en CLAP y VST3 siempre que sea posible."
+        "La conversación sobre inteligencia artificial en audio cambió de eje: pasó de la moda de generar canciones enteras con un prompt a herramientas concretas que eliminan fricción técnica dentro del DAW.",
+        "En el día a día, los productores aprovechan la IA para detectar enmascaramiento de frecuencias, limpiar voces dañadas, separar stems y resolver tareas repetitivas como el gain staging.",
+        "Al comparar etapas, el mastering asistido (como Ozone o servicios automáticos) está mucho más maduro que la mezcla completa por IA, que todavía falla cuando hay revisiones creativas e iteraciones humanas.",
+        "El consenso entre ingenieros profesionales se resume bien: la IA se encarga de la ciencia (limpieza, fase, balance inicial) y el humano mantiene el arte (gusto, emoción e intención)."
       ],
-      tags: ["CLAP", "VST3", "Open Audio"]
+      tags: ["IA", "Mezcla", "Mastering", "DAW"]
     },
     {
-      id: "misc-ia-en-estudio",
-      category: "Misceláneas",
-      date: "Ejemplo · Dic 2026",
+      id: "tip-gain-staging-lufs",
+      category: "Tips de Audio",
+      date: "Dic 2026",
       readTime: "3 min",
-      title: "IA en el estudio: ¿herramienta creativa o atajo?",
+      title: "Gain staging y loudness actual: por qué -14 a -16 LUFS ganó la batalla",
       excerpt:
-        "Reflexión breve sobre dónde la inteligencia artificial aporta valor real (prompts, prototipos, limpieza de audio) y dónde sigue mandando el oído humano.",
+        "Equilibrar niveles de entrada y apuntar a un techo de -1.0 dBTP deja tus mezclas con mejor dinámica en streaming.",
       body: [
-        "Entre el entusiasmo desmedido y el rechazo total, en la práctica la inteligencia artificial funciona mejor cuando la tratamos como un asistente de taller.",
-        "Ayuda muchísimo a destrabar ideas, prototipar arreglos, automatizar tareas aburridas o construir utilidades a medida como scripts de Python y herramientas de sonido.",
-        "Pero el criterio estético, la intención emocional y la decisión final de cuándo algo 'suena bien' siguen siendo completamente humanas."
+        "Antes de abrir tu primer compresor o EQ, tomarte dos minutos para equilibrar los niveles de entrada cambia por completo cómo responde cada plugin — especialmente en emulaciones analógicas y saturadores.",
+        "Apuntar a un promedio cercano a -18 dBFS RMS (con picos cómodos por debajo de -6 dBFS) te da margen y evita que el aumento de volumen engañe al oído cuando hacés bypass.",
+        "A la hora de exportar, las plataformas de streaming estabilizaron sus objetivos alrededor de -14 a -16 LUFS con techo True Peak en -1.0 dBTP: la guerra del volumen dio paso a mezclas más limpias y con mayor rango dinámico."
       ],
-      tags: ["IA", "Producción", "Opinión"]
+      tags: ["Mezcla", "Mastering", "LUFS", "Niveles"]
+    },
+    {
+      id: "panorama-plugins-ia-clap",
+      category: "Novedades",
+      date: "Dic 2026",
+      readTime: "4 min",
+      title: "Panorama de plugins IA: mezcla, stems, restauración y el lugar de CLAP",
+      excerpt:
+        "Un repaso por las herramientas de referencia del sector y por qué el formato abierto CLAP sigue ganando terreno entre desarrolladores independientes.",
+      body: [
+        "En mezcla inteligente destacan suites como iZotope Neutron 5 y sonible (smart:EQ 4, smart:comp 2), orientadas a corregir resonancias y enmascaramiento de forma transparente y editable.",
+        "En mastering in-the-box, iZotope Ozone 12 y propuestas directas como Music Hack Master Plan lideran las cadenas modulares. En restauración de voces y diálogos, Accentize dxRevive Pro e iZotope RX 11 marcan la vara.",
+        "La separación de stems dejó de depender de la nube y ya viene integrada de forma nativa en DAWs como Logic Pro, Ableton Live 12 Suite, Cubase Pro 15 y FL Studio.",
+        "Mientras las grandes suites siguen ancladas en VST3, AU y AAX, el estándar abierto CLAP crece con fuerza entre desarrolladores independientes y hosts modernos: por eso en Estudio Siete Dos priorizamos CLAP y VST3."
+      ],
+      tags: ["Plugins", "CLAP", "VST3", "Stems"]
+    },
+    {
+      id: "datos-ia-musica-2026",
+      category: "Misceláneas",
+      date: "Dic 2026",
+      readTime: "3 min",
+      title: "4 datos que explican el momento actual de la IA musical",
+      excerpt:
+        "Mercado multimillonario, altísima adopción en el estudio, pruebas a ciegas sorprendentes y una brecha enorme entre subidas y escuchas reales.",
+      body: [
+        "El mercado global de IA en música y audio se estima entre $5.2B y $6.65B, con proyecciones de crecimiento anual del 23% al 28% hacia los próximos años.",
+        "Según encuestas del sector, entre el 78% y el 87% de los productores usa alguna herramienta de IA: lidera la separación de stems (~71%), seguida por ideación (~44%), maquetas (~40%) y asistencia de mezcla/mastering (~32%).",
+        "La paradoja del streaming: aunque las pistas generadas por IA representan entre el 18% y más del 40% de las subidas diarias en plataformas, solo capturan entre el 0.5% y el 3% de las escuchas reales.",
+        "En pruebas a ciegas (Deezer/Ipsos), cerca del 97% de los oyentes no logra distinguir con certeza un tema 100% IA de uno humano, lo que impulsó acuerdos formales de licenciamiento y modelos entrenados con consentimiento en sellos como Universal, Warner, Sony y BMG."
+      ],
+      tags: ["Datos", "Industria", "IA", "Streaming"]
+    },
+    {
+      id: "videos-debates-ia-audio",
+      category: "Misceláneas",
+      date: "Dic 2026",
+      readTime: "3 min",
+      title: "Qué mirar en YouTube: pruebas reales, copilotos de mezcla y debates",
+      excerpt:
+        "Una guía rápida de temas y formatos de video que realmente aportan valor si querés seguir de cerca la evolución del audio con IA.",
+      body: [
+        "Si buscás comparativas prácticas en YouTube, enfocá la búsqueda en pruebas A/B reales con plugins como Neutron 5, smart:EQ 4, Waves Curves Equator/Resolve, dxRevive Pro y VocAlign.",
+        "Otro frente interesante son los copilotos conversacionales de mezcla (como MixingGPT o EchoJay), que leen métricas de sesión como LUFS, fase y choques de frecuencia para sugerir ajustes.",
+        "También vale la pena buscar mesas redondas de ingenieros (como los paneles de Waves), donde se discute con criterio real dónde aporta la IA y dónde el oído sigue siendo irremplazable.",
+        "Búsquedas útiles: \"The Best AI Plugins for Music Production\", \"Best AI Music Tools for Producers What Actually Works\" y \"AI Mixing Assistant plugin review\"."
+      ],
+      tags: ["Videos", "YouTube", "IA", "Producción"]
     }
   ],
 
