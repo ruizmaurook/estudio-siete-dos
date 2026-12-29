@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estudio Siete Dos — Plugins de Audio, Tips, Novedades e IA</title>
+  <meta
+    name="description"
+    content="Plugins de audio independientes (VST3, CLAP, AU), novedades, tips de mezcla y producción, y misceláneas de música e inteligencia artificial por Estudio Siete Dos."
+  />
+  <meta property="og:title" content="Estudio Siete Dos — Plugins de Audio & Laboratorio Creativo" />
+  <meta
+    property="og:description"
+    content="Descargá plugins de audio independientes, tips de sonido, novedades y herramientas de IA musical."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Navegación superior -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Estudio Siete Dos - Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="brand-text">ESTUDIO <strong>SIETE DOS</strong></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#plugins">Plugins</a>
+        <a href="#herramienta-ia">IA &amp; Suno</a>
+        <a href="#novedades">Novedades &amp; Tips</a>
+        <a href="#patreon">Patreon</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#patreon" class="btn btn-coral btn-sm nav-cta" data-patreon-link>
+          Apoyar en Patreon
+        </a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#plugins">Plugins</a>
+      <a href="#herramienta-ia">IA &amp; Suno</a>
+      <a href="#novedades">Novedades &amp; Tips</a>
+      <a href="#patreon">Patreon</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#patreon" class="btn btn-coral" data-patreon-link>Apoyar en Patreon</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <canvas id="heroCanvas" class="hero-canvas"></canvas>
+        <div class="hero-glow"></div>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <span class="hero-badge">Laboratorio independiente de audio &amp; IA</span>
+        <h1 id="heroTitle">ESTUDIO SIETE DOS</h1>
+        <p class="hero-lead" id="heroTagline">
+          Plugins de audio independientes, tips de mezcla y producción, novedades del sector y
+          misceláneas entre música e inteligencia artificial.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#plugins" class="btn btn-coral btn-lg">Explorar Plugins</a>
+          <a href="#patreon" class="btn btn-ghost btn-lg" data-patreon-link>Sumarse en Patreon</a>
+        </div>
+
+        <div class="hero-stats" aria-label="Resumen del estudio">
+          <div class="stat">
+            <span class="stat-value">VST3 · CLAP</span>
+            <span class="stat-label">Formatos modernos</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Audio + IA</span>
+            <span class="stat-label">Tips y herramientas</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Comunidad</span>
+            <span class="stat-label">Respaldado en Patreon</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#plugins" class="scroll-hint" aria-label="Bajar a plugins">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sección principal: Plugins -->
+    <section class="section section-plugins" id="plugins">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Catálogo principal</span>
+            <h2>Plugins de Audio</h2>
+          </div>
+          <p class="section-desc">
+            Herramientas diseñadas para sonar musical, consumir poca CPU y acompañar tu flujo de
+            trabajo en el DAW.
+          </p>
+        </div>
+
+        <!-- Barra de filtros -->
+        <div class="filter-bar">
+          <div class="filter-chips" id="pluginCategories" role="tablist" aria-label="Categorías de plugins">
+            <!-- Generado por JS -->
+          </div>
+
+          <div class="filter-controls">
+            <select id="formatFilter" class="select-control" aria-label="Filtrar por formato">
+              <option value="Todos">Todos los formatos</option>
+              <option value="VST3">VST3</option>
+              <option value="CLAP">CLAP</option>
+              <option value="AU">AU</option>
+            </select>
+            <input
+              type="search"
+              id="pluginSearch"
+              class="search-control"
+              placeholder="Buscar plugin..."
+              aria-label="Buscar plugin"
+            />
+          </div>
+        </div>
+
+        <div class="plugins-grid" id="pluginsGrid">
+          <!-- Generado por JS -->
+        </div>
+
+        <p class="empty-state" id="pluginsEmpty" hidden>
+          No se encontraron plugins con ese filtro. Probá otra categoría o búsqueda.
+        </p>
+
+        <div class="plugins-note">
+          <span class="dot-live" aria-hidden="true"></span>
+          <span>Próximamente se irán sumando los enlaces de descarga directa de cada plugin. Apoyá el proyecto en Patreon para acceder antes a las betas.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyecto destacado: Chatbot for SUNO -->
+    <section class="section section-spotlight" id="herramienta-ia">
+      <div class="container">
+        <div class="spotlight-card" id="spotlightCard">
+          <!-- Generado por JS desde featuredProject -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Novedades, Tips y Misceláneas -->
+    <section class="section section-articles" id="novedades">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Blog &amp; Laboratorio</span>
+            <h2>Novedades, Tips y Misceláneas</h2>
+          </div>
+          <p class="section-desc">
+            Actualizaciones de plugins, técnicas de audio y música, y experimentos con inteligencia
+            artificial aplicados a la producción.
+          </p>
+        </div>
+
+        <div class="filter-chips filter-chips--spaced" id="articleCategories" role="tablist" aria-label="Categorías de artículos">
+          <!-- Generado por JS -->
+        </div>
+
+        <div class="articles-grid" id="articlesGrid">
+          <!-- Generado por JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Patreon / Apoyo -->
+    <section class="section section-patreon" id="patreon">
+      <div class="container">
+        <div class="patreon-banner">
+          <div class="patreon-head">
+            <span class="eyebrow eyebrow-coral">Comunidad &amp; Donativos</span>
+            <h2 id="patreonHeading">Apoyá Estudio Siete Dos</h2>
+            <p id="patreonDesc"></p>
+          </div>
+
+          <div class="tiers-grid" id="tiersGrid">
+            <!-- Generado por JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section section-contact" id="contacto">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <span class="eyebrow">Contacto</span>
+            <h2>¿Probaste un plugin o tenés una idea?</h2>
+            <p>
+              Escribime para reportar bugs, sugerir funciones para próximos plugins, compartir
+              música hecha con nuestras herramientas o colaborar.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="#" id="contactEmailBtn" class="btn btn-coral btn-lg">Enviar correo</a>
+            <a href="#" id="contactGithubBtn" class="btn btn-ghost btn-lg" target="_blank" rel="noopener">
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">ESTUDIO <strong>SIETE DOS</strong></span>
+        <p id="footerNote">Hecho con dedicación desde Estudio Siete Dos.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#plugins">Plugins</a>
+        <a href="#herramienta-ia">IA &amp; Suno</a>
+        <a href="#novedades">Novedades</a>
+        <a href="#patreon">Patreon</a>
+      </div>
+      <div class="footer-copy">
+        © <span id="yearNow"></span> Estudio Siete Dos
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de detalle de Plugin -->
+  <div class="modal-backdrop" id="pluginModal" role="dialog" aria-modal="true" aria-labelledby="pluginModalTitle" hidden>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar ventana">&times;</button>
+      <div id="pluginModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Modal de lectura de Artículo -->
+  <div class="modal-backdrop" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle" hidden>
+    <div class="modal-panel modal-panel--article">
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar artículo">&times;</button>
+      <div id="articleModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Aviso flotante (toast) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/content.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
